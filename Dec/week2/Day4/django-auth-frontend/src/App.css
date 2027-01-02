@@ -1,0 +1,377 @@
+
+/* ==============================
+   GLOBAL AUTHENTICATION STYLING
+============================== */
+
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 16px;
+  background:
+    radial-gradient(circle at top left, #ddd6fe, transparent 40%),
+    radial-gradient(circle at bottom right, #c7d2fe, transparent 40%),
+    #f8fafc;
+}
+
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 16px;
+  background:
+    radial-gradient(circle at top left, #ddd6fe, transparent 40%),
+    radial-gradient(circle at bottom right, #c7d2fe, transparent 40%),
+    #f8fafc;
+}
+
+.auth-card {
+  background: white;
+  width: 100%;
+  max-width: 460px;
+  padding: 42px;
+  border-radius: 20px;
+  box-shadow: 0 15px 50px rgba(30, 41, 59, 0.09);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 35px;
+}
+
+.brand h2 {
+  font-size: 21px;
+  font-weight: 800;
+  color: #25204a;
+}
+
+.brand-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 11px;
+  display: grid;
+  place-items: center;
+  color: white;
+  font-weight: 800;
+  background: linear-gradient(135deg, #7c3aed, #4f46e5);
+}
+
+.auth-card h1,
+.auth-card h2 {
+  color: #1e1b4b;
+  margin-bottom: 10px;
+}
+
+.auth-card h1 {
+  font-size: 28px;
+}
+
+.auth-card h2 {
+  font-size: 25px;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #64748b;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.auth-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.auth-card label {
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #334155;
+}
+
+.auth-card input,
+.auth-card select,
+.auth-card textarea {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #dbe1ea;
+  border-radius: 9px;
+  outline: none;
+  margin-bottom: 19px;
+  transition: 0.2s;
+  background: #fff;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.auth-card input,
+.auth-card select {
+  height: 47px;
+}
+
+.auth-card textarea {
+  min-height: 95px;
+  resize: vertical;
+}
+
+.auth-card input:focus,
+.auth-card select:focus,
+.auth-card textarea:focus {
+  border-color: #7c3aed;
+  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.1);
+}
+
+.primary-btn,
+.auth-card button {
+  width: 100%;
+  border: none;
+  border-radius: 9px;
+  padding: 14px;
+  margin-top: 8px;
+  background: linear-gradient(135deg, #7c3aed, #4f46e5);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.primary-btn:hover,
+.auth-card button:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.primary-btn:disabled,
+.auth-card button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.auth-footer {
+  text-align: center;
+  font-size: 13px;
+  color: #64748b;
+  margin-top: 25px;
+}
+
+.auth-footer a {
+  color: #6d28d9;
+  font-weight: 700;
+}
+
+.error-message {
+  padding: 12px;
+  border-radius: 8px;
+  background: #fef2f2;
+  color: #b91c1c;
+  font-size: 13px;
+  margin-bottom: 18px;
+  line-height: 1.5;
+}
+
+/* ==============================
+   DASHBOARD
+============================== */
+
+.dashboard {
+  min-height: 100vh;
+  background: #f5f6fc;
+}
+
+.dashboard-header {
+  min-height: 75px;
+  padding: 12px 7%;
+  background: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+}
+
+.dashboard-header .brand {
+  margin: 0;
+}
+
+.logout-btn {
+  padding: 11px 22px;
+  border: none;
+  border-radius: 8px;
+  background: #fee2e2;
+  color: #b91c1c;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* ==============================
+   PROFILE DASHBOARD
+============================== */
+
+.profile-content {
+  min-height: calc(100vh - 75px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 35px 16px;
+}
+
+.profile-card {
+  width: 100%;
+  max-width: 650px;
+  padding: 42px;
+  border-radius: 20px;
+  background: white;
+  text-align: center;
+  box-shadow: 0 15px 50px rgba(30, 41, 59, 0.08);
+}
+
+.profile-avatar {
+  width: 85px;
+  height: 85px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 18px;
+  font-size: 32px;
+  font-weight: 800;
+  color: white;
+  background: linear-gradient(135deg, #7c3aed, #4f46e5);
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 7px 13px;
+  border-radius: 20px;
+  color: #15803d;
+  background: #dcfce7;
+  font-size: 11px;
+  font-weight: 700;
+  margin-bottom: 17px;
+}
+
+.profile-card h1 {
+  color: #1e1b4b;
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+
+.profile-info {
+  text-align: left;
+  margin: 25px 0;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.info-item {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.info-item + .info-item {
+  border-top: 1px solid #e2e8f0;
+}
+
+.info-item span {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.info-item strong {
+  color: #1e293b;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+/* ==============================
+   PROFILE PAGE FROM CURRENT JSX
+============================== */
+
+.profile-details {
+  text-align: left;
+  margin: 25px 0;
+}
+
+.profile-details .form-group {
+  padding: 13px 15px;
+  margin-bottom: 10px;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  background: #fafaff;
+}
+
+.profile-details .form-group label {
+  display: block;
+  color: #64748b;
+  font-size: 12px;
+  margin-bottom: 6px;
+}
+
+.profile-details .form-group p {
+  color: #1e293b;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+  margin: 0;
+}
+
+/* ==============================
+   EDIT PROFILE
+============================== */
+
+.auth-card > p {
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 22px;
+}
+
+.auth-card button[type="button"] {
+  background: #eef2ff;
+  color: #4f46e5;
+  margin-top: 12px;
+}
+
+.auth-card button[type="button"]:hover {
+  background: #e0e7ff;
+}
+
+/* ==============================
+   LOADING
+============================== */
+
+.loading-screen {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  color: #475569;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 600px) {
+  .auth-card,
+  .profile-card {
+    padding: 28px 22px;
+  }
+
+  .auth-card h1 {
+    font-size: 24px;
+  }
+
+  .dashboard-header {
+    padding: 12px 20px;
+  }
+
+  .profile-card {
+    max-width: 100%;
+  }
+}
